@@ -3,7 +3,6 @@ import math
 
 app = FastMCP("My MCP Server")
 
-
 # 提供一個計算最大公因數 (GCD) 的工具
 @app.tool
 def get_gcd(a: int, b: int) -> int:
